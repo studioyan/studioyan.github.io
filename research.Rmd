@@ -3,5 +3,4 @@ title: "Research"
 ---
 
 - [Current](current.html)
-- [Modeling works in medical research](modeling-works.html)
 - [Publications](publications.html)

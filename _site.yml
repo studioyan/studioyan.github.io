@@ -20,8 +20,6 @@ navbar:
       menu:
         - text: "Current"
           href: current.html
-        - text: "Modeling works in medical research"
-          href: modeling-works.html
         - text: "Publications"
           href: publications.html
     - text: "Studio"

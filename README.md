@@ -13,8 +13,8 @@ its heading — content to be added.
 | `index.Rmd` | Home page (site landing page) |
 | `about.Rmd` | About page (bullet links to Home, CV, Profiles, Contact) |
 | `cv.Rmd`, `profiles.Rmd`, `contact.Rmd` | About subpages (Profiles holds the ORCID and Google Scholar links) |
-| `research.Rmd` | Research page (bullet links to Current, Statistical works, Publications) |
-| `current.Rmd`, `modeling-works.Rmd`, `publications.Rmd` | Research subpages |
+| `research.Rmd` | Research page (bullet links to Current, Publications) |
+| `current.Rmd`, `publications.Rmd` | Research subpages |
 | `studio.Rmd` | Studio page (bullet links to Blog, Artworks, archived works) |
 | `blog.Rmd`, `artworks.Rmd` | Studio subpages |
 | `styles.css` | Fonts and colours (Courier, black on white, blue links) |
