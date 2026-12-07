@@ -1,6 +1,6 @@
 # Personal Website Template
 
-Source for [studiojan.github.io](https://studiojan.github.io), built
+Source for [studioyan.github.io](https://studioyan.github.io), built
 with [R Markdown websites](https://rmarkdown.rstudio.com/lesson-13.html) and
 deployed automatically by GitHub Actions. Each page currently contains only
 its heading — content to be added.
