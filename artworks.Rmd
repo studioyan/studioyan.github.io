@@ -3,7 +3,7 @@ title: "Artworks"
 ---
 
 ::: {.artworks}
-## 2024–2025
+## 2024 – 2025
 
 [Recollection](artworks/recollection.html)
 :   [11 Claude](artworks/11-claude.html) · [2](artworks/2.html) · [14](artworks/14.html) · [15](artworks/15.html) · [21](artworks/21.html) · [38](artworks/c8.html) · [39](artworks/39.html) · [55](artworks/55.html) · [57](artworks/57.html) · [46/64](artworks/64.html) · [68](artworks/68.html) · [7](artworks/7.html)
