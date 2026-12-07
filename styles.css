@@ -1,7 +1,6 @@
-/* Aptos is served by Adobe Fonts once the web project is linked;
-   until then visitors see Helvetica (Mac) or Arial (Windows). */
+/* Helvetica on Apple devices; Windows has no Helvetica, so it uses Arial. */
 body {
-  font-family: Aptos, "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
   background-color: #ffffff;
   color: #000000;
 }
