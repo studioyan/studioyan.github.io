@@ -39,12 +39,6 @@ Lissing, Mattias, Daphne Vassiliou, Ylva Floderus, Pauline Harper, Jacinth Yan, 
 
 Hagström, Hannes, Jacinth Yan, Mats Talbäck, Anna Andreasson, Göran Walldius, Matteo Bottai, and Niklas Hammar. “Improved Prediction of 10-Year Risk of Severe Liver Disease in the General Population Using Commonly Available Biomarkers.” *Alimentary Pharmacology & Therapeutics* 57, no. 4 (2023): 418–425. [link](https://doi.org/10.1111/apt.17374)
 
-## Preprints
-
-Yan, Jane, Rebecka Keijser, and Yihui Yang. “History of Premenstrual Disorder, Lifestyle Factors, and the Risk of Perinatal Depression: A Nationwide Register-Based Study.” Preprint, SSRN, 2026. [link](https://doi.org/10.2139/ssrn.6075265)
-
-Green, Rasmus Walter, Ruben Heremans, Daniela Fischerova, Jacinth Yan, Linda Eriksson, Floriana Mascilini, Antonia C. Testa, Dorella Franchi, Povilas Sladkevicius, Lil Valentin, Gina Opolskiene, Lucia Anna Haak, Robert Fruscio, Valentina Chiappa, Juan Luis Alcázar, David Cibula, Stefano Guerriero, Filip Frühauf, Joseph W. Carlson, Willem Mestdagh, Tom Bourne, Dirk Timmerman, Thierry Van den Bosch, and Elisabeth Epstein. “Development and Internal Validation of Competing Risks Models That Combine Demographic and Ultrasound Features with the ESMO-ESGO-ESTRO or ESGO/ESTRO/ESP Risk Classifications to Predict Recurrence or Progression in Endometrial Cancer: Results from the IETA-4 Cohort Follow-Up Study.” Preprint, SSRN, 2025. [link](https://doi.org/10.2139/ssrn.5864415)
-
 ## Conference Abstracts
 
 Oltra, Javier, Ingrid Ekström, Maria Larsson, Jane Yan, Giulia Grande, and Erika J. Laukka. “Associations between Isolated and Combined Olfactory Dysfunction and Cognitive Impairment with Future Dementia in Community-Dwelling Older Adults.” *Alzheimer’s & Dementia* 21, suppl. 3 (2025): e105482. [link](https://doi.org/10.1002/alz70857_105482)
@@ -54,8 +48,4 @@ Fuchs, Michael, Jane Ha, Jane Yan, Matteo Bottai, Mingyang Song, Tracey G. Simon
 Hagström, Hannes, Jacinth Yan, Mats Talbäck, Anna Andreasson, Göran Walldius, Matteo Bottai, and Niklas Hammar. “Prediction of Ten-Year Risk of Severe Liver Disease in the General Population Using Commonly Available Biomarkers.” *Journal of Hepatology* 77, suppl. 1 (2022): S24. [link](https://doi.org/10.1016/s0168-8278%2822%2900462-7)
 
 Lissing, Mattias, Daphne Vassiliou, Ylva Floderus, Jacinth Yan, Hannes Hagström, Eliane Sardh, and Staffan Wahlin. “Cancer Risk in Acute Hepatic Porphyria: A Nationwide Matched Cohort Study in 1,245 Individuals.” *Journal of Hepatology* 77, suppl. 1 (2022): S530. [link](https://doi.org/10.1016/s0168-8278%2822%2901381-2)
-
-## Other
-
-Marsk, Richard, Freja Freedman, Jacinth Yan, Lena Karlsson, and Gunilla Sandborgh-Englund. “Fetmaoperation kan försämra munhälsan – stort behov av kostrådgivning.” *Tandläkartidningen* 115, no. 8 (2023): 58–59. [link](https://www.tandlakartidningen.se/vetenskap/fetmaoperation-kan-forsamra-munhalsan-stort-behov-av-kostradgivning/)
 :::
