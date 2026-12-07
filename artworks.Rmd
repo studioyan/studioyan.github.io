@@ -1,3 +1,16 @@
 ---
 title: "Artworks"
 ---
+
+::: {.artworks}
+## 2024–2025
+
+[Recollection](artworks/recollection.html)
+:   [11 Claude](artworks/11-claude.html) · [2](artworks/2.html) · [14](artworks/14.html) · [15](artworks/15.html) · [21](artworks/21.html) · [38](artworks/c8.html) · [39](artworks/39.html) · [55](artworks/55.html) · [57](artworks/57.html) · [46/64](artworks/64.html) · [68](artworks/68.html) · [7](artworks/7.html)
+
+[Imagination](artworks/imagination.html)
+:   [13 Spirited Away](artworks/13-spirited-away.html) · [27 Robots](artworks/27-robots.html) · [31 Picardy Third](artworks/sunspots.html) · [33 Vision](artworks/vision.html) · [35 Crab Canon](artworks/brokenvase.html) · [36 Memories](artworks/memories.html) · [37 To the End of the World](artworks/39691172930.html) · [58 Demian](artworks/58-interpreting-demian.html) · [59 Eternal Return](artworks/eternal-return.html) · [62 Rhythm](artworks/rhythms.html) · [65 Rose Garden](artworks/rose-garden.html)
+
+[Memory](artworks/memory.html)
+:   [12 Sandberg](artworks/sandberg.html) · [22 Shared Space](artworks/22-shared-space.html) · [24 Day and Night](artworks/24-day-and-night.html) · [32 Moonlight](artworks/32.html) · [53 Sonnet 53](artworks/sonnet.html) · [69 Three Worlds](artworks/three-worlds.html) · [71 Fictions are True](artworks/71-fictions-are-true.html)
+:::

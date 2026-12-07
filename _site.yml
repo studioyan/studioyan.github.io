@@ -27,8 +27,6 @@ navbar:
       menu:
         - text: "Artworks"
           href: artworks.html
-        - text: "Archived works"
-          href: https://janeyan.se
 output:
   html_document:
     css: styles.css

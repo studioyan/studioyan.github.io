@@ -15,8 +15,9 @@ its heading — content to be added.
 | `cv.Rmd`, `profiles.Rmd`, `contact.Rmd` | About subpages (Profiles holds the ORCID, Google Scholar, ResearchGate and LinkedIn links) |
 | `research.Rmd` | Research page (bullet links to Current, Publications) |
 | `current.Rmd`, `publications.Rmd` | Research subpages |
-| `studio.Rmd` | Studio page (bullet links to Artworks, archived works) |
-| `artworks.Rmd` | Studio subpage |
+| `studio.Rmd` | Studio page (bullet link to Artworks) |
+| `artworks.Rmd` | Artworks page: links to every archived work, by gallery |
+| `artworks/` | Static archive of the former janeyan.se Adobe Portfolio site (pages, images, full-size originals, videos), copied as-is into the built site |
 | `styles.css` | Site styles (Helvetica, black on white, orange links, hover menus, CV layout) |
 | `nav-dropdown.html` | Script making the About/Research/Studio dropdowns click through to their pages |
 

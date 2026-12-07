@@ -1,0 +1,16 @@
+/* Overrides for the static archive of janeyan.se. The archive has no Adobe
+   scripts, so images load directly and the mobile menu cannot open. */
+/* Adobe hides the page until its script fades it in */
+body.transition-enabled { opacity: 1 !important; }
+/* ...and hides image grids until its script has laid them out */
+.grid--main { visibility: visible !important; }
+.project-module-image img, .e2e-site-project-module-image {
+  max-width: 100%;
+  height: auto;
+}
+.hamburger-click-area, .responsive-nav { display: none !important; }
+@media (max-width: 932px) {
+  .site-header nav { display: block !important; padding-top: 16px; }
+}
+.archive-note { margin-top: 6px; font-size: 12px; color: #999; }
+.archive-note a { color: inherit; }

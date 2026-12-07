@@ -3,4 +3,3 @@ title: "Studio"
 ---
 
 - [Artworks](artworks.html)
-- [Archived works](https://janeyan.se)
