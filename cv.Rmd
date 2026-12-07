@@ -21,9 +21,9 @@ title: "CV"
 2016/09 – 2019/06
 :   Undergraduate Research Assistant, School of Public Health, Xiamen University
 
-2014/09 – 2019/06
-:   Bachelor of Medicine in Preventive Medicine, Xiamen University
-
 2015/11 – 2016/10
 :   Student Researcher, XMU-China team, iGEM Synthetic Biology Competition 2016
+
+2014/09 – 2019/06
+:   Bachelor of Medicine in Preventive Medicine, Xiamen University
 :::
