@@ -20,10 +20,63 @@ a {
   margin-top: 0;
 }
 
-/* Section titles on the CV page (Experience, Honor & Award) and the
-   Artworks page (2024–2025) */
+/* Home page: introduction on the left, portrait on the right, where she
+   looks toward the text. On narrow screens the photo sits above the text. */
+.home {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(180px, 300px);
+  grid-template-areas: "text photo";
+  column-gap: clamp(2em, 5vw, 4em);
+  align-items: start;
+}
+
+.home-photo {
+  grid-area: photo;
+}
+
+.home-photo p {
+  margin: 0;
+}
+
+.home-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.home-text {
+  grid-area: text;
+  font-size: 17px;
+  line-height: 1.65;
+  max-width: 34em;
+}
+
+.home-text p {
+  margin: 0 0 1em;
+}
+
+@media (max-width: 767px) {
+  .home {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "photo" "text";
+    row-gap: 1.75em;
+  }
+
+  .home-photo {
+    max-width: 300px;
+  }
+}
+
+/* Contact page: one item per line */
+.contact .line-block {
+  line-height: 1.8;
+}
+
+/* Section titles on the CV page (Experience, Honor & Award), the
+   Artworks page (2024–2025) and the Publications page */
 .cv h2,
-.artworks h2 {
+.artworks h2,
+.publications h2 {
   font-size: 20px;
   margin-bottom: 1em;
 }
@@ -33,8 +86,17 @@ a {
    R Markdown's own ".section h2" navbar-offset rule loads after this file
    and overrides any h2 top margin. */
 .cv .section + .section,
-.artworks .section + .section {
+.artworks .section + .section,
+.publications .section + .section {
   margin-top: 3em;
+}
+
+/* Publications: one reference per paragraph, with a hanging indent as in
+   a Chicago bibliography */
+.publications p {
+  padding-left: 2em;
+  text-indent: -2em;
+  margin: 0 0 1em;
 }
 
 /* Two columns: dates (CV) or gallery names (Artworks) on the left, entries

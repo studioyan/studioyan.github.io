@@ -1,3 +1,15 @@
 ---
-title: "Home"
+title: "Jane Yan"
 ---
+
+::: {.home}
+::: {.home-photo}
+<img src="images/jane-yan.jpg" alt="Portrait of Jane Yan" width="800" height="1000">
+:::
+
+::: {.home-text}
+I am currently a visiting student at the Research Center for Neurophilosophy and Ethics of Neurosciences in the Faculty of Philosophy, Philosophy of Science and Religious Studies at LMU Munich. My research focuses on color philosophy and vision science.
+
+Before joining LMU Munich, I obtained my master’s degree in Global Health from Karolinska Institutet, where I then worked as a medical statistician.
+:::
+:::

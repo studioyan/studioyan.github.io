@@ -1,3 +1,13 @@
 ---
 title: "Contact"
 ---
+
+::: {.contact}
+| Jiajin Yan
+| [+46 70 072 55 15](tel:+46700725515)
+| [jiajin.yan@campus.lmu.de](mailto:jiajin.yan@campus.lmu.de)
+| [jiajin.yan@outlook.com](mailto:jiajin.yan@outlook.com)
+| Düsseldorfer Str. 20
+| 80804 Munich
+| Germany
+:::
