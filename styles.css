@@ -20,10 +20,19 @@ a {
   margin-top: 0;
 }
 
-/* CV page: dates in a left column, entries on the right */
+/* CV page section titles (Experience, Awards). The top margin is the same
+   42px as the space after the page title, so both gaps match. */
+.cv h2 {
+  font-size: 20px;
+  margin-top: 2.1em;
+  margin-bottom: 1em;
+}
+
+/* CV page: dates in a left column, entries on the right. The date column
+   has a fixed width so entries line up across sections. */
 .cv dl {
   display: grid;
-  grid-template-columns: max-content 1fr;
+  grid-template-columns: 9em 1fr;
   column-gap: clamp(2.5em, 6vw, 5em);
   row-gap: 1.4em;
 }
