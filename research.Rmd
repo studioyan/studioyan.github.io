@@ -2,5 +2,4 @@
 title: "Research"
 ---
 
-- [Current](current.html)
 - [Publications](publications.html)

@@ -2,24 +2,25 @@
 
 Source for [studioyan.github.io](https://studioyan.github.io), built
 with [R Markdown websites](https://rmarkdown.rstudio.com/lesson-13.html) and
-deployed automatically by GitHub Actions. Each page currently contains only
-its heading — content to be added.
+deployed automatically by GitHub Actions.
 
 ## Structure
 
 | File | Purpose |
 | --- | --- |
 | `_site.yml` | Site configuration: navbar and shared options |
-| `index.Rmd` | Home page (site landing page) |
+| `index.Rmd` | Home page: short introduction next to the portrait |
+| `images/` | Images used by the pages (`jane-yan.jpg`, the home-page portrait) |
 | `about.Rmd` | About page (bullet links to Home, CV, Profiles, Contact) |
-| `cv.Rmd`, `profiles.Rmd`, `contact.Rmd` | About subpages (Profiles holds the ORCID, Google Scholar, ResearchGate and LinkedIn links) |
-| `research.Rmd` | Research page (bullet links to Current, Publications) |
-| `current.Rmd`, `publications.Rmd` | Research subpages |
+| `cv.Rmd`, `profiles.Rmd`, `contact.Rmd` | About subpages (Profiles holds the ORCID, Google Scholar, ResearchGate and LinkedIn links; Contact holds name, phone, emails and address, one per line) |
+| `research.Rmd` | Research page (bullet link to Publications) |
+| `publications.Rmd` | Publications in Chicago style, grouped by type and newest first, each with a "link" to the paper |
 | `studio.Rmd` | Studio page (bullet link to Artworks) |
 | `artworks.Rmd` | Artworks page: links to every archived work, by gallery |
 | `artworks/` | Static archive of the former janeyan.se Adobe Portfolio site (pages, images, full-size originals, videos), copied as-is into the built site |
-| `styles.css` | Site styles (Helvetica, black on white, orange links, hover menus, CV layout) |
-| `nav-dropdown.html` | Script making the About/Research/Studio dropdowns click through to their pages |
+| `styles.css` | Site styles (Helvetica, black on white, orange links, hover menus, Home/CV/Artworks/Publications layouts) |
+| `nav-dropdown.html` | Script making the About/Research/Studio dropdowns click through to their pages (an include, so it is kept out of the built site) |
+| `robots.txt` | Lets search engines crawl the site and points them to `sitemap.xml`, which the workflow writes on every deploy |
 
 ## How to edit
 

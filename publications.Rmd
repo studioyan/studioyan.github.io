@@ -1,3 +1,61 @@
 ---
 title: "Publications"
 ---
+
+::: {.publications}
+## Journal Articles
+
+Moskatel, Leon S., Liza Smirnoff, Hanna Muhlrad, Jane Yan, and Nina Bohm-Starke. “The Impact of Migraine on Fertility and Family Planning in the Nationwide Swedish Health Care Registry.” *Headache* 66, no. 10 (2026): 2350–2358. [link](https://doi.org/10.1111/head.70158)
+
+Harlow, Bernard L., Jane Yan, Hanna Mühlrad, Donghao Lu, and Nina Bohm-Starke. “The Association between Vulvodynia and Subsequent Morbidity across the Life Course.” *Journal of Lower Genital Tract Disease* 30, no. 3 (2026): 237–242. [link](https://doi.org/10.1097/lgt.0000000000000939)
+
+Dey, Linda, Juhana Rautiola, Olof Akre, Lars Egevad, Abolfazl Hosseini, Reza Mehrazin, Jaakko Patrakka, Daniel Ranti, Lotta Renström-Koskela, John Sfakianos, Tomas Thiel, Per Henrik Vincent, Jane Yan, Gunnar Steineck, and Peter Wiklund. “Long-Term Oncological Outcomes of Bladder Cancer: A Population-Based Study with a 25-Year Follow-Up.” *BJU International* 137, no. 1 (2026): 95–102. [link](https://doi.org/10.1111/bju.16883)
+
+Shabana, Hana, Carolyn E. Cesta, Jane Yan, Nele Brusselaers, and Kenny A. Rodriguez-Wallberg. “Proton Pump Inhibitors and the Risk of Infection during Pregnancy and Postpartum: A Population-Based Register Cohort Study in Sweden.” *Lancet Obstetrics, Gynaecology, & Women’s Health* 1, no. 2 (2025): e132–e140. [link](https://doi.org/10.1016/j.lanogw.2025.100009)
+
+Wiklund, Anna-Klara, Giola Santoni, Jane Yan, Cecilia Radkiewicz, Shaohua Xie, Helgi Birgisson, Eivind Ness-Jensen, My von Euler-Chelpin, Joonas H. Kauppila, and Jesper Lagergren. “Risk of Gastric Adenocarcinoma after Eradication of Helicobacter pylori.” *Gastroenterology* 169, no. 2 (2025): 244–250.e1. [link](https://doi.org/10.1053/j.gastro.2025.01.239)
+
+Harlow, Bernard L., Hanna Mühlrad, Jane Yan, Donghao Lu, and Nina Bohm-Starke. “The Association between Urological Conditions across the Life Course and Provoked Vulvodynia.” *Journal of Women’s Health* 34, no. 7 (2025): 918–923. [link](https://doi.org/10.1089/jwh.2024.0933)
+
+Freedman, Freja, Richard Marsk, Jane Yan, Lena Karlsson, and Gunilla Sandborgh-Englund. “Dental Outcomes after Gastric Bypass and Sleeve Gastrectomy: A Register-Based Study.” *Surgery for Obesity and Related Diseases* 21, no. 5 (2025): 570–579. [link](https://doi.org/10.1016/j.soard.2024.12.001)
+
+Harlow, Bernard L., Hanna Mühlrad, Jane Yan, Evelina Linnros, Donghao Lu, Matthew P. Fox, and Nina Bohm-Starke. “Psychiatric Morbidity across the Life Course and Provoked Vulvodynia: Is It Dependent upon the Presence of Non–Stress-Related Immune Dysfunction?” *Journal of Sexual Medicine* 21, no. 9 (2024): 800–806. [link](https://doi.org/10.1093/jsxmed/qdae082)
+
+Wiklund, Anna-Klara, Giola Santoni, Jane Yan, Cecilia Radkiewicz, Shaohua Xie, Helgi Birgisson, Eivind Ness-Jensen, My von Euler-Chelpin, Joonas H. Kauppila, and Jesper Lagergren. “Risk of Esophageal Adenocarcinoma after Helicobacter pylori Eradication Treatment in a Population-Based Multinational Cohort Study.” *Gastroenterology* 167, no. 3 (2024): 485–492.e3. [link](https://doi.org/10.1053/j.gastro.2024.03.016)
+
+Marsk, Richard, Freja Freedman, Jacinth Yan, Lena Karlsson, and Gunilla Sandborgh-Englund. “Metabolic Surgery and Oral Health: A Register-Based Study.” *Oral Diseases* 30, no. 3 (2024): 1643–1651. [link](https://doi.org/10.1111/odi.14548)
+
+van Wyk, Pieter, Marcus Wannberg, Anna Gustafsson, Jane Yan, Agneta Wikman, Louis Riddez, and Carl-Magnus Wahlgren. “Characteristics of Traumatic Major Haemorrhage in a Tertiary Trauma Center.” *Scandinavian Journal of Trauma, Resuscitation and Emergency Medicine* 32, no. 1 (2024): 24. [link](https://doi.org/10.1186/s13049-024-01196-z)
+
+Andersson, Daniel P., Karin Littmann, Gustav Kindborg, Daniel Eklund, Kristina Sejersen, Jane Yan, Daniel Eriksson Hogling, Paolo Parini, and Jonas Brinck. “Relation among Hypertriglyceridaemia, Cardiometabolic Disease, and Hereditary Factors—Design and Rationale of the Stockholm hyperTRIglyceridaemia REGister Study.” *European Heart Journal Open* 4, no. 2 (2024): oeae010. [link](https://doi.org/10.1093/ehjopen/oeae010)
+
+Persson, Jonas, Jacinth Yan, Oskar Angerås, Dimitrios Venetsanos, Anders Jeppsson, Iwar Sjögren, Rikard Linder, David Erlinge, Torbjörn Ivert, and Elmir Omerovic. “PCI or CABG for Left Main Coronary Artery Disease: The SWEDEHEART Registry.” *European Heart Journal* 44, no. 30 (2023): 2833–2842. [link](https://doi.org/10.1093/eurheartj/ehad369)
+
+Harlow, Bernard L., Chad M. Coleman, Hanna Mühlrad, Jacinth Yan, Evelina Linnros, Donghao Lu, Matthew P. Fox, and Nina Bohm-Starke. “The Association between Immune-Related Conditions across the Life-Course and Provoked Vulvodynia.” *Journal of Pain* 24, no. 8 (2023): 1415–1422. [link](https://doi.org/10.1016/j.jpain.2023.03.007)
+
+Pettersson, Anna-Klara, Giola Santoni, Jacinth Yan, Cecilia Radkiewicz, Shaohua Xie, Helgi Birgisson, Eivind Ness-Jensen, My von Euler-Chelpin, Joonas H. Kauppila, and Jesper Lagergren. “Cohort Profile: Nordic Helicobacter Pylori Eradication Project (NordHePEP).” *Scandinavian Journal of Gastroenterology* 58, no. 5 (2023): 453–459. [link](https://doi.org/10.1080/00365521.2022.2144435)
+
+Lissing, Mattias, Daphne Vassiliou, Ylva Floderus, Pauline Harper, Jacinth Yan, Hannes Hagström, Eliane Sardh, and Staffan Wahlin. “Risk for Incident Comorbidities, Nonhepatic Cancer and Mortality in Acute Hepatic Porphyria: A Matched Cohort Study in 1244 Individuals.” *Journal of Inherited Metabolic Disease* 46, no. 2 (2023): 286–299. [link](https://doi.org/10.1002/jimd.12583)
+
+Hagström, Hannes, Jacinth Yan, Mats Talbäck, Anna Andreasson, Göran Walldius, Matteo Bottai, and Niklas Hammar. “Improved Prediction of 10-Year Risk of Severe Liver Disease in the General Population Using Commonly Available Biomarkers.” *Alimentary Pharmacology & Therapeutics* 57, no. 4 (2023): 418–425. [link](https://doi.org/10.1111/apt.17374)
+
+## Preprints
+
+Yan, Jane, Rebecka Keijser, and Yihui Yang. “History of Premenstrual Disorder, Lifestyle Factors, and the Risk of Perinatal Depression: A Nationwide Register-Based Study.” Preprint, SSRN, 2026. [link](https://doi.org/10.2139/ssrn.6075265)
+
+Green, Rasmus Walter, Ruben Heremans, Daniela Fischerova, Jacinth Yan, Linda Eriksson, Floriana Mascilini, Antonia C. Testa, Dorella Franchi, Povilas Sladkevicius, Lil Valentin, Gina Opolskiene, Lucia Anna Haak, Robert Fruscio, Valentina Chiappa, Juan Luis Alcázar, David Cibula, Stefano Guerriero, Filip Frühauf, Joseph W. Carlson, Willem Mestdagh, Tom Bourne, Dirk Timmerman, Thierry Van den Bosch, and Elisabeth Epstein. “Development and Internal Validation of Competing Risks Models That Combine Demographic and Ultrasound Features with the ESMO-ESGO-ESTRO or ESGO/ESTRO/ESP Risk Classifications to Predict Recurrence or Progression in Endometrial Cancer: Results from the IETA-4 Cohort Follow-Up Study.” Preprint, SSRN, 2025. [link](https://doi.org/10.2139/ssrn.5864415)
+
+## Conference Abstracts
+
+Oltra, Javier, Ingrid Ekström, Maria Larsson, Jane Yan, Giulia Grande, and Erika J. Laukka. “Associations between Isolated and Combined Olfactory Dysfunction and Cognitive Impairment with Future Dementia in Community-Dwelling Older Adults.” *Alzheimer’s & Dementia* 21, suppl. 3 (2025): e105482. [link](https://doi.org/10.1002/alz70857_105482)
+
+Fuchs, Michael, Jane Ha, Jane Yan, Matteo Bottai, Mingyang Song, Tracey G. Simon, Weimin Ye, Andrew T. Chan, and Jonas F. Ludvigsson. “Platelet P2Y12 Inhibitor Use and Risk of Colorectal Cancer and Related Death.” *Gastroenterology* 166, no. 5 (2024): S-268–S-269. [link](https://doi.org/10.1016/s0016-5085%2824%2901101-6)
+
+Hagström, Hannes, Jacinth Yan, Mats Talbäck, Anna Andreasson, Göran Walldius, Matteo Bottai, and Niklas Hammar. “Prediction of Ten-Year Risk of Severe Liver Disease in the General Population Using Commonly Available Biomarkers.” *Journal of Hepatology* 77, suppl. 1 (2022): S24. [link](https://doi.org/10.1016/s0168-8278%2822%2900462-7)
+
+Lissing, Mattias, Daphne Vassiliou, Ylva Floderus, Jacinth Yan, Hannes Hagström, Eliane Sardh, and Staffan Wahlin. “Cancer Risk in Acute Hepatic Porphyria: A Nationwide Matched Cohort Study in 1,245 Individuals.” *Journal of Hepatology* 77, suppl. 1 (2022): S530. [link](https://doi.org/10.1016/s0168-8278%2822%2901381-2)
+
+## Other
+
+Marsk, Richard, Freja Freedman, Jacinth Yan, Lena Karlsson, and Gunilla Sandborgh-Englund. “Fetmaoperation kan försämra munhälsan – stort behov av kostrådgivning.” *Tandläkartidningen* 115, no. 8 (2023): 58–59. [link](https://www.tandlakartidningen.se/vetenskap/fetmaoperation-kan-forsamra-munhalsan-stort-behov-av-kostradgivning/)
+:::
