@@ -20,12 +20,18 @@ a {
   margin-top: 0;
 }
 
-/* CV page section titles (Experience, Awards). The top margin is the same
-   42px as the space after the page title, so both gaps match. */
+/* CV page section titles (Experience, Awards) */
 .cv h2 {
   font-size: 20px;
-  margin-top: 2.1em;
   margin-bottom: 1em;
+}
+
+/* Space above the second and later CV sections: 42px, the same as the
+   space after the page title. It goes on the section, not the h2, because
+   R Markdown's own ".section h2" navbar-offset rule loads after this file
+   and overrides any h2 top margin. */
+.cv .section + .section {
+  margin-top: 3em;
 }
 
 /* CV page: dates in a left column, entries on the right. The date column
