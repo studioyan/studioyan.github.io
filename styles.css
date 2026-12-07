@@ -14,15 +14,3 @@ a {
   display: block;
   margin-top: 0;
 }
-
-/* CV page: each section sits in its own block (edges kept invisible) */
-.cv-block {
-  border: 1px solid transparent;
-  padding: 16px 20px 6px;
-  margin-bottom: 20px;
-}
-
-.cv-block h2 {
-  font-size: 20px;
-  margin-top: 0;
-}
