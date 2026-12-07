@@ -15,3 +15,12 @@ title: "CV"
 - 2026/10 – present: Program student in Philosophy, LMU Munich
 - 2026/01 – 2026/06: Philosophy of Science I and II, Stockholm University
 :::
+
+::: {.cv-block}
+## Research and professional experience
+
+- 2026/09 – present: Visiting Student, Research Center for Neurophilosophy and Ethics of Neurosciences, LMU Munich
+- 2020/09 – 2026/06: Medical Statistician, Biostatistics Core Facility, Karolinska Institutet
+- 2016/09 – 2019/06: Undergraduate Research Assistant, School of Public Health, Xiamen University
+- 2015/11 – 2016/10: Student Researcher, XMU-China team, iGEM Synthetic Biology Competition 2016
+:::
