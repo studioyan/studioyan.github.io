@@ -12,13 +12,13 @@ its heading — content to be added.
 | `_site.yml` | Site configuration: navbar and shared options |
 | `index.Rmd` | Home page (site landing page) |
 | `about.Rmd` | About page (bullet links to Home, CV, Profiles, Contact) |
-| `cv.Rmd`, `profiles.Rmd`, `contact.Rmd` | About subpages (Profiles holds the ORCID and Google Scholar links) |
+| `cv.Rmd`, `profiles.Rmd`, `contact.Rmd` | About subpages (Profiles holds the ORCID, Google Scholar, ResearchGate and LinkedIn links) |
 | `research.Rmd` | Research page (bullet links to Current, Publications) |
 | `current.Rmd`, `publications.Rmd` | Research subpages |
-| `studio.Rmd` | Studio page (bullet links to Blog, Artworks, archived works) |
-| `blog.Rmd`, `artworks.Rmd` | Studio subpages |
-| `styles.css` | Fonts and colours (Courier, black on white, blue links) |
-| `nav-dropdown.html` | Script making the About/Studio dropdowns click through to their pages |
+| `studio.Rmd` | Studio page (bullet links to Artworks, archived works) |
+| `artworks.Rmd` | Studio subpage |
+| `styles.css` | Site styles (Helvetica, black on white, orange links, hover menus, CV layout) |
+| `nav-dropdown.html` | Script making the About/Research/Studio dropdowns click through to their pages |
 
 ## How to edit
 
