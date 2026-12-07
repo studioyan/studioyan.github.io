@@ -14,3 +14,22 @@ a {
   display: block;
   margin-top: 0;
 }
+
+/* CV page: dates in a left column, entries on the right */
+.cv dl {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  column-gap: clamp(2.5em, 6vw, 5em);
+  row-gap: 1.4em;
+  margin-top: 1.5em;
+}
+
+.cv dt {
+  font-weight: normal;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.cv dd {
+  margin: 0;
+}
