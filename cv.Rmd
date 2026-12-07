@@ -20,7 +20,7 @@ title: "CV"
 ## Research and professional experience
 
 - 2026/09 – present: Visiting Student, Research Center for Neurophilosophy and Ethics of Neurosciences, LMU Munich
-- 2020/09 – 2026/06: Medical Statistician, Biostatistics Core Facility, Karolinska Institutet
+- 2020/09 – 2025/12: Medical Statistician, Karolinska Institutet
 - 2016/09 – 2019/06: Undergraduate Research Assistant, School of Public Health, Xiamen University
 - 2015/11 – 2016/10: Student Researcher, XMU-China team, iGEM Synthetic Biology Competition 2016
 :::
