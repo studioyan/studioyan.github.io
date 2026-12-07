@@ -1,5 +1,7 @@
+/* Aptos is served by Adobe Fonts once the web project is linked;
+   until then visitors see Helvetica (Mac) or Arial (Windows). */
 body {
-  font-family: "Courier New", Courier, monospace;
+  font-family: Aptos, "Helvetica Neue", Helvetica, Arial, sans-serif;
   background-color: #ffffff;
   color: #000000;
 }
@@ -8,8 +10,21 @@ a {
   color: #ff8c00;
 }
 
-/* Open the About dropdown on mouse hover (Bootstrap default is click) */
+/* Open dropdown menus on mouse hover (Bootstrap default is click) */
 .navbar .dropdown:hover > .dropdown-menu {
   display: block;
+  margin-top: 0;
+}
+
+/* CV page: each section sits in its own bordered block */
+.cv-block {
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 16px 20px 6px;
+  margin-bottom: 20px;
+}
+
+.cv-block h2 {
+  font-size: 20px;
   margin-top: 0;
 }

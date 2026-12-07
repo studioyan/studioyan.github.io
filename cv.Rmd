@@ -2,12 +2,16 @@
 title: "CV"
 ---
 
-## Education
+::: {.cv-block}
+## Degrees
 
 - 2019/09 – 2020/06: Master of Medical Sciences in Global Health, Karolinska Institutet
 - 2014/09 – 2019/06: Bachelor of Medicine in Preventive Medicine, Xiamen University
+:::
 
+::: {.cv-block}
 ## Courses
 
-- 2026 – present: Program student in Philosophy, LMU Munich
+- 2026/10 – present: Program student in Philosophy, LMU Munich
 - 2026/01 – 2026/06: Philosophy of Science I and II, Stockholm University
+:::
