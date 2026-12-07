@@ -1,10 +1,10 @@
 ---
-title: "Jane Yan"
+title: "Jiajin Yan"
 ---
 
 ::: {.home}
 ::: {.home-photo}
-<img src="images/jane-yan.jpg" alt="Portrait of Jane Yan" width="800" height="1000">
+<img src="images/jiajin-yan.jpg" alt="Portrait of Jiajin Yan" width="800" height="800">
 :::
 
 ::: {.home-text}
