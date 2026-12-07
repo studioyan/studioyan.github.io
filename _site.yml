@@ -1,6 +1,6 @@
 name: "my-website"
 output_dir: "_site"
-exclude: ["README.md", "*.Rproj", "nav-dropdown.html"]
+exclude: ["README.md", "*.Rproj", "nav-dropdown.html", "google-site-verification.html"]
 navbar:
   title: "Jane Yan's Website"
   left:
@@ -28,5 +28,6 @@ navbar:
 output:
   html_document:
     css: styles.css
-    include:
+    includes:
+      in_header: google-site-verification.html
       after_body: nav-dropdown.html
