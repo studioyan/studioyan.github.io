@@ -4,7 +4,7 @@ title: "Jiajin Yan"
 
 ::: {.home}
 ::: {.home-photo}
-<img src="images/jiajin-yan.jpg" alt="Portrait of Jiajin Yan" width="800" height="800">
+<img src="images/jiajin-yan-bw.jpg" alt="Portrait of Jiajin Yan" width="800" height="1200">
 :::
 
 ::: {.home-text}
