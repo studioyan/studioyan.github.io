@@ -9,6 +9,11 @@ a {
   color: #ff8c00;
 }
 
+/* Space between each page's title and its content */
+#header {
+  margin-bottom: 3em;
+}
+
 /* Open dropdown menus on mouse hover (Bootstrap default is click) */
 .navbar .dropdown:hover > .dropdown-menu {
   display: block;
@@ -21,7 +26,6 @@ a {
   grid-template-columns: max-content 1fr;
   column-gap: clamp(2.5em, 6vw, 5em);
   row-gap: 1.4em;
-  margin-top: 1.5em;
 }
 
 .cv dt {
