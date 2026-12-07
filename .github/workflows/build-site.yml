@@ -32,6 +32,21 @@ jobs:
       - name: Render site
         run: Rscript -e 'rmarkdown::render_site()'
 
+      - name: Write sitemap.xml listing every page (for search engines)
+        run: |
+          cd _site
+          {
+            echo '<?xml version="1.0" encoding="UTF-8"?>'
+            echo '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+            find . -name '*.html' ! -path './site_libs/*' ! -name 'google*.html' | sed 's|^\./||' | sort |
+              while read -r page; do
+                [ "$page" = index.html ] && page=''
+                echo "  <url><loc>https://studioyan.github.io/$page</loc></url>"
+              done
+            echo '</urlset>'
+          } > sitemap.xml
+          cat sitemap.xml
+
       - uses: actions/configure-pages@v5
 
       - uses: actions/upload-pages-artifact@v3
