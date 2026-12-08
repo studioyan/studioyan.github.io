@@ -13,8 +13,6 @@ navbar:
           href: cv.html
         - text: "Profiles"
           href: profiles.html
-        - text: "Contact"
-          href: index.html#contact
     - text: "Research"
       href: research.html
       menu:

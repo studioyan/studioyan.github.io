@@ -11,7 +11,7 @@ deployed automatically by GitHub Actions.
 | `_site.yml` | Site configuration: navbar and shared options |
 | `index.Rmd` | Home page: "Jiajin Yan" (introduction) and "Contact" sections, each title with a line under it, next to the portrait |
 | `images/` | Images used by the pages (`jiajin-yan-bw.jpg`, the black-and-white home-page portrait, uncropped) |
-| `about.Rmd` | About page (bullet links to Home, CV, Profiles, and Contact, which jumps to the home page's Contact section) |
+| `about.Rmd` | About page (bullet links to Home, CV and Profiles; the contact details are on the home page) |
 | `cv.Rmd`, `profiles.Rmd` | About subpages (Profiles holds the ORCID, Google Scholar, ResearchGate and LinkedIn links, one per line) |
 | `research.Rmd` | Research page (bullet link to Publications) |
 | `publications.Rmd` | Publications in Chicago style, grouped by type and newest first, each with a "link" to the paper |
