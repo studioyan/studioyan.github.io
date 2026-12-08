@@ -1,7 +1,8 @@
-/* Helvetica on Apple devices; Windows has no Helvetica, so it uses Arial. */
+/* Helvetica on Apple devices; Windows has no Helvetica, so it uses Arial.
+   Background: light grey #f2f2f2. */
 body {
   font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
-  background-color: #ffffff;
+  background-color: #f2f2f2;
   color: #000000;
 }
 
