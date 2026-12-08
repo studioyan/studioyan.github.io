@@ -19,7 +19,7 @@ pagetitle: "CV – Jiajin Yan"
 :   Medical Statistician, Karolinska Institutet
 
 2019/09 – 2020/06
-:   Master of Medical Sciences in Global Health, Karolinska Institutet
+:   Master of Medical Science in Global Health, Karolinska Institutet
 
 2016/09 – 2019/06
 :   Undergraduate Research Assistant, School of Public Health, Xiamen University
