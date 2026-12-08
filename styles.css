@@ -62,8 +62,9 @@ a {
   }
 }
 
-/* Contact page: one item per line */
-.contact .line-block {
+/* Contact and Profiles pages: one item per line, no bullets */
+.contact .line-block,
+.profiles .line-block {
   line-height: 1.8;
 }
 
