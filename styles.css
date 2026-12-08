@@ -1,9 +1,25 @@
 /* Helvetica on Apple devices; Windows has no Helvetica, so it uses Arial.
-   Background: light grey #f2f2f2. */
+   Background: a very light blue-grey. */
 body {
   font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
-  background-color: #f2f2f2;
+  background-color: #f5f7fa;
   color: #000000;
+}
+
+/* Menu bar in the same blue-grey as the page. Its thin bottom line and the
+   highlight behind the current/open menu use slightly darker blue-greys. */
+.navbar-default {
+  background-color: #f5f7fa;
+  border-color: #e1e6ed;
+}
+
+.navbar-default .navbar-nav > .active > a,
+.navbar-default .navbar-nav > .active > a:hover,
+.navbar-default .navbar-nav > .active > a:focus,
+.navbar-default .navbar-nav > .open > a,
+.navbar-default .navbar-nav > .open > a:hover,
+.navbar-default .navbar-nav > .open > a:focus {
+  background-color: #e6ebf2;
 }
 
 a {
