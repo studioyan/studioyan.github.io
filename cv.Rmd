@@ -1,5 +1,6 @@
 ---
 title: "CV"
+pagetitle: "CV – Jiajin Yan"
 ---
 
 ::: {.cv}

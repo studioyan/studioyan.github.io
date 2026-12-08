@@ -1,5 +1,6 @@
 ---
 title: "Studio"
+pagetitle: "Studio – Jiajin Yan"
 ---
 
 - [Artworks](artworks.html)

@@ -1,5 +1,6 @@
 ---
 title: "About"
+pagetitle: "About – Jiajin Yan"
 ---
 
 - [Home](index.html)

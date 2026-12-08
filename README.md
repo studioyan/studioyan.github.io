@@ -9,7 +9,7 @@ deployed automatically by GitHub Actions.
 | File | Purpose |
 | --- | --- |
 | `_site.yml` | Site configuration: navbar and shared options |
-| `index.Rmd` | Home page: "Jiajin Yan" (introduction) and "Contact" sections, each title with a line under it, next to the portrait (with the photographer's © credit under it) |
+| `index.Rmd` | Home page: "Jiajin Yan" (introduction) and "Contact" sections, each title with a line under it, next to the portrait (with the photographer's © credit under it); it also tells Google the website's name, "Jiajin Yan" |
 | `images/` | Images used by the pages (`jiajin-yan-bw.jpg`, the black-and-white home-page portrait, uncropped) |
 | `about.Rmd` | About page (bullet links to Home, CV and Profiles; the contact details are on the home page) |
 | `cv.Rmd`, `profiles.Rmd` | About subpages (Profiles holds the ORCID, Google Scholar, ResearchGate and LinkedIn links, one per line) |
@@ -29,6 +29,10 @@ deployed automatically by GitHub Actions.
 2. Commit and push to `main`.
 3. GitHub Actions renders the site with `rmarkdown::render_site()` and
    publishes it to GitHub Pages — no local R installation required.
+
+In each page's front matter, `title` is the heading shown on the page and
+`pagetitle` is the name in browser tabs and Google results (for example
+"CV – Jiajin Yan").
 
 To preview locally instead, install R and RStudio, open
 `github_site.Rproj`, and run `rmarkdown::render_site()`; the result appears

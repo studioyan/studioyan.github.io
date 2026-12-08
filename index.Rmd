@@ -31,3 +31,14 @@ Before joining LMU Munich, I obtained my master’s degree in Global Health from
 :::
 :::
 :::
+
+<!-- Tells Google the website's name, which it shows above search results
+     (otherwise it shows "GitHub") -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Jiajin Yan",
+  "url": "https://studioyan.github.io/"
+}
+</script>

@@ -1,5 +1,6 @@
 ---
 title: "Artworks"
+pagetitle: "Artworks – Jiajin Yan"
 ---
 
 ::: {.artworks}

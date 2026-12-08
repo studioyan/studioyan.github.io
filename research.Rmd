@@ -1,5 +1,6 @@
 ---
 title: "Research"
+pagetitle: "Research – Jiajin Yan"
 ---
 
 - [Publications](publications.html)

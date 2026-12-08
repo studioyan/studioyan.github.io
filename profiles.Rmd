@@ -1,5 +1,6 @@
 ---
 title: "Profiles"
+pagetitle: "Profiles – Jiajin Yan"
 ---
 
 ::: {.profiles}
