@@ -1,7 +1,5 @@
 /* Overrides for the static archive of janeyan.se. The archive has no Adobe
    scripts, so images load directly and the mobile menu cannot open. */
-/* Same light grey page background as the rest of the website (styles.css) */
-html { background-color: #f8f8f8 !important; }
 /* Adobe hides the page until its script fades it in */
 body.transition-enabled { opacity: 1 !important; }
 /* ...and hides image grids until its script has laid them out */

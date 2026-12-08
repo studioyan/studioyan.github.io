@@ -18,7 +18,7 @@ deployed automatically by GitHub Actions.
 | `studio.Rmd` | Studio page (bullet link to Artworks) |
 | `artworks.Rmd` | Artworks page: links to every archived work, by gallery |
 | `artworks/` | Static archive of the former janeyan.se Adobe Portfolio site (pages, images, full-size originals, videos), copied as-is into the built site |
-| `styles.css` | Site styles (Helvetica, black on light grey #f8f8f8, orange links, hover menus, Home/CV/Artworks/Publications layouts); the archive gets the same grey from `artworks/css/archive.css` |
+| `styles.css` | Site styles (Helvetica, black on light grey #f8f8f8, orange links, hover menus, Home/CV/Artworks/Publications layouts); the archived artwork pages keep their original white background |
 | `nav-dropdown.html` | Script making the About/Research/Studio dropdowns click through to their pages (an include, so it is kept out of the built site) |
 | `google-site-verification.html` | Google Search Console ownership tag, added to every page's `<head>` (an include, kept out of the built site) |
 | `robots.txt` | Lets search engines crawl the site and points them to `sitemap.xml`, which the workflow writes on every deploy |
