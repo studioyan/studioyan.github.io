@@ -32,6 +32,15 @@ jobs:
       - name: Render site
         run: Rscript -e 'rmarkdown::render_site()'
 
+      # GitHub Pages lets browsers reuse a cached styles.css for 10 minutes, and
+      # a normal reload refreshes the page but not its stylesheet. Linking it as
+      # styles.css?v=<content hash> gives every changed stylesheet a new address.
+      - name: Make browsers load the current stylesheet
+        run: |
+          v=$(sha1sum _site/styles.css | cut -c1-10)
+          find _site -maxdepth 1 -name '*.html' -exec sed -i "s|href=\"styles.css\"|href=\"styles.css?v=$v\"|" {} +
+          grep -o 'href="styles.css[^"]*"' _site/index.html
+
       - name: Write sitemap.xml listing every page (for search engines)
         run: |
           cd _site
