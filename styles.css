@@ -56,6 +56,28 @@ a {
   margin: 0 0 0.75em;
 }
 
+/* Home page section titles ("Jiajin Yan", "Contact"): text-sized, with a
+   thin line underneath that spans only the text column (the photo sits in
+   the other column). The two-class selector beats R Markdown's own
+   ".section h2" anchor-offset rule; scroll-margin-top does that job instead,
+   so a link to index.html#contact isn't hidden under the fixed menu bar. */
+.home-text .section h2 {
+  font-size: 16px;
+  font-weight: normal;
+  line-height: 1.6;
+  margin: 0 0 1.2em;
+  padding: 0 0 0.5em;
+  border-bottom: 1px solid #000000;
+}
+
+.home-text .section {
+  scroll-margin-top: 70px;
+}
+
+.home-text .section + .section {
+  margin-top: 2.5em;
+}
+
 @media (max-width: 767px) {
   .home {
     grid-template-columns: minmax(0, 1fr);

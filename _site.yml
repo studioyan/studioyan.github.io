@@ -14,7 +14,7 @@ navbar:
         - text: "Profiles"
           href: profiles.html
         - text: "Contact"
-          href: contact.html
+          href: index.html#contact
     - text: "Research"
       href: research.html
       menu:

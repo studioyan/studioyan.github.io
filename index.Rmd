@@ -8,8 +8,22 @@ title: "Jiajin Yan"
 :::
 
 ::: {.home-text}
+## Jiajin Yan
+
 I am currently a visiting student at the Research Center for Neurophilosophy and Ethics of Neurosciences in the Faculty of Philosophy, Philosophy of Science and Religious Studies at LMU Munich. My research focuses on color philosophy and vision science.
 
 Before joining LMU Munich, I obtained my master’s degree in Global Health from Karolinska Institutet, where I then worked as a medical statistician.
+
+## Contact
+
+::: {.contact}
+| Jiajin Yan
+| [+46 70 072 55 15](tel:+46700725515)
+| [jiajin.yan@campus.lmu.de](mailto:jiajin.yan@campus.lmu.de)
+| [jiajin.yan@outlook.com](mailto:jiajin.yan@outlook.com)
+| Düsseldorfer Str. 20
+| 80804 Munich
+| Germany
+:::
 :::
 :::
