@@ -9,7 +9,7 @@ deployed automatically by GitHub Actions.
 | File | Purpose |
 | --- | --- |
 | `_site.yml` | Site configuration: navbar and shared options |
-| `index.Rmd` | Home page: "Jiajin Yan" (introduction) and "Contact" sections, each title with a line under it, next to the portrait |
+| `index.Rmd` | Home page: "Jiajin Yan" (introduction) and "Contact" sections, each title with a line under it, next to the portrait (with the photographer's © credit under it) |
 | `images/` | Images used by the pages (`jiajin-yan-bw.jpg`, the black-and-white home-page portrait, uncropped) |
 | `about.Rmd` | About page (bullet links to Home, CV and Profiles; the contact details are on the home page) |
 | `cv.Rmd`, `profiles.Rmd` | About subpages (Profiles holds the ORCID, Google Scholar, ResearchGate and LinkedIn links, one per line) |

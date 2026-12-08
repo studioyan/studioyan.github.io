@@ -5,6 +5,10 @@ pagetitle: "Jiajin Yan"
 ::: {.home}
 ::: {.home-photo}
 <img src="images/jiajin-yan-bw.jpg" alt="Portrait of Jiajin Yan" width="800" height="1200">
+
+::: {.photo-credit}
+© Melissa Bungartz Fotografie Erleben
+:::
 :::
 
 ::: {.home-text}
@@ -22,7 +26,7 @@ Before joining LMU Munich, I obtained my master’s degree in Global Health from
 | [jiajin.yan@campus.lmu.de](mailto:jiajin.yan@campus.lmu.de)
 | [jiajin.yan@outlook.com](mailto:jiajin.yan@outlook.com)
 | Düsseldorfer Str. 20
-| 80804 Munich
+| 80804 München-Schwabing-West
 | Germany
 :::
 :::

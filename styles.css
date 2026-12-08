@@ -45,6 +45,14 @@ a {
   height: auto;
 }
 
+/* Photographer's credit under the portrait: small and grey */
+.photo-credit {
+  margin-top: 0.6em;
+  font-size: 12px;
+  line-height: 1.4;
+  color: #666666;
+}
+
 /* A little larger than the other pages' 14px */
 .home-text {
   grid-area: text;
