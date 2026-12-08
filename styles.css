@@ -31,8 +31,11 @@ a {
   align-items: start;
 }
 
+/* The photo starts level with the line under "Jiajin Yan": the height of
+   a section title's text and padding (16px x 1.6 line height + 8px) */
 .home-photo {
   grid-area: photo;
+  margin-top: calc(16px * 1.6 + 8px);
 }
 
 .home-photo p {
@@ -96,6 +99,7 @@ a {
 
   .home-photo {
     max-width: 300px;
+    margin-top: 0;
   }
 }
 
