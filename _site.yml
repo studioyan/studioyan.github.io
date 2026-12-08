@@ -2,7 +2,7 @@ name: "my-website"
 output_dir: "_site"
 exclude: ["README.md", "*.Rproj", "nav-dropdown.html", "google-site-verification.html"]
 navbar:
-  title: "Jane Yan's Website"
+  title: "Jane's Website"
   left:
     - text: "About"
       href: about.html
