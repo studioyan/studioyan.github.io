@@ -45,9 +45,15 @@ a {
   height: auto;
 }
 
-/* Same text size and spacing as the other pages (the site default) */
+/* A little larger than the other pages' 14px */
 .home-text {
   grid-area: text;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.home-text p {
+  margin: 0 0 0.75em;
 }
 
 @media (max-width: 767px) {
