@@ -4,7 +4,7 @@ pagetitle: "Jiajin Yan"
 
 ::: {.home}
 ::: {.home-photo}
-<img src="images/jiajin-yan-bw.jpg" alt="Portrait of Jiajin Yan" width="800" height="1200">
+<img src="images/jiajin-yan-copper.jpg" alt="Portrait of Jiajin Yan" width="800" height="1014">
 
 ::: {.photo-credit}
 © Melissa Bungartz Fotografie Erleben

@@ -21,8 +21,8 @@ a {
   margin-top: 0;
 }
 
-/* Home page: introduction on the left, portrait on the right, where she
-   looks toward the text. On narrow screens the photo sits above the text. */
+/* Home page: introduction on the left, portrait on the right. On narrow
+   screens the photo sits above the text. */
 .home {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(180px, 300px);

@@ -10,7 +10,7 @@ deployed automatically by GitHub Actions.
 | --- | --- |
 | `_site.yml` | Site configuration: navbar and shared options |
 | `index.Rmd` | Home page: "Jiajin Yan" (introduction) and "Contact" sections, each title with a line under it, next to the portrait (with the photographer's © credit under it); it also tells Google the website's name, "Jiajin Yan" |
-| `images/` | Images used by the pages (`jiajin-yan-bw.jpg`, the black-and-white home-page portrait, uncropped) |
+| `images/` | Images used by the pages (`jiajin-yan-copper.jpg`, the home-page portrait in color on a copper background, uncropped) |
 | `about.Rmd` | About page (bullet links to Home, CV and Profiles; the contact details are on the home page) |
 | `cv.Rmd`, `profiles.Rmd` | About subpages (Profiles holds the ORCID, Google Scholar, ResearchGate and LinkedIn links, one per line) |
 | `research.Rmd` | Research page (bullet link to Publications) |
